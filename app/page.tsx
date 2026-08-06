@@ -1,3 +1,4 @@
+import Link from "next/link";
 import HeroSvg from "@/components/core/hero-svg";
 import {AnimatedTooltipPreview} from "@/components/core/avatar"
 import { CardSection } from "@/components/core/card-section";
@@ -23,7 +24,12 @@ Your dedicated engineering partner for scalable code and seamless launch executi
               <Button size="lg" className="rounded-full px-6">
                 Book a call with us
               </Button>
-              <Button variant="outline" size="lg" className="rounded-full px-6">
+              <Button
+                variant="outline"
+                size="lg"
+                className="rounded-full px-6"
+                render={<Link href="/case-study" />}
+              >
                 Explore case studies
               </Button>
             </div>
