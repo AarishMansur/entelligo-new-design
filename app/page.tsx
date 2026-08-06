@@ -1,12 +1,12 @@
-import {NavigationMenuDemo} from "@/components/core/Nabar";
 import HeroSvg from "@/components/core/hero-svg";
 import {AnimatedTooltipPreview} from "@/components/core/avatar"
+import { CardSection } from "@/components/core/card-section";
+import { TrustedPartners } from "@/components/core/trusted-partners";
 import { Button } from "@/components/ui/button";
 
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
-      <NavigationMenuDemo />
       <main className="flex-1 container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center min-h-[calc(100vh-6rem)]">
           <div className="order-2 ml-4 lg:order-1">
@@ -37,6 +37,8 @@ Your dedicated engineering partner for scalable code and seamless launch executi
           </div>
         </div>
       </main>
+      <TrustedPartners />
+      <CardSection />
     </div>
   );
 }
